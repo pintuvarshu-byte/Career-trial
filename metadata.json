@@ -1,0 +1,6 @@
+{
+  "name": "CareerTrial",
+  "description": "An AI-agent-style career simulator. Test-drive careers with adaptive mini-tasks, real-time evaluation, and a personalized Fit Score.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
